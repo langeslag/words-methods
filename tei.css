@@ -2,10 +2,9 @@
 @namespace xml url(http://www.w3.org/XML/1998/namespace);
 
 @font-face {
-  font-family: "Junicode";
-  src: local("Junicode"),
-       url("https://langeslag.uni-goettingen.de/fonts/JunicodeVF-Roman.woff2") format("woff2"),
-   	   url("https://langeslag.uni-goettingen.de/fonts/JunicodeTwoBetaVF-Roman.ttf") format("truetype");
+  font-family: "Junicode VF";
+    src: url('https://cdn.jsdelivr.net/gh/psb1558/Junicode-font/webfiles/JunicodeTwoBetaVF-Roman.woff2') format('woff2'),
+        url('https://cdn.jsdelivr.net/gh//psb1558/Junicode-font/webfiles/JunicodeTwoBetaVF-Roman.ttf') format('truetype');
 }
 
 @font-face {
@@ -15,7 +14,7 @@
   }
   
 TEI {
-    font-family: "Junicode", serif;
+    font-family: "Junicode VF", serif;
 }
 
 titleStmt {
